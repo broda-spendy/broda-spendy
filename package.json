@@ -1,0 +1,14 @@
+{
+  "name": "qr-decryptor",
+  "version": "0.1.0",
+  "description": "Standalone QR payload parser and AES-GCM decryptor for mobile QR codes",
+  "main": "src/decryptor.js",
+  "scripts": {
+    "test": "jest --config jest.config.js"
+  },
+  "author": "generated",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
